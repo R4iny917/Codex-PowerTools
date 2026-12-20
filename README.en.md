@@ -12,7 +12,8 @@
 
 <p align="center">
   <a href="README.md">简体中文</a> ·
-  <a href="#quick-start">Quick start</a> ·
+  <a href="#install-with-one-prompt">Install with one prompt</a> ·
+  <a href="#quick-start">Manual setup</a> ·
   <a href="#install-in-codex">Install in Codex</a> ·
   <a href="#data-and-privacy">Data and privacy</a>
 </p>
@@ -25,6 +26,14 @@ The entire plugin was inspired by [**Agy Powertools**](https://github.com/WhiteB
 </picture>
 
 *The interface is in Simplified Chinese. All screenshots use synthetic sessions and fictional projects.*
+
+## Install with one prompt
+
+Send this to Codex or another AI agent that can run commands on your computer.
+
+```text
+Install https://github.com/R4iny917/Codex-PowerTools in Codex, verify the installation, and tell me how to open it.
+```
 
 ## Quick start
 

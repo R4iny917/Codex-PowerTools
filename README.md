@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  简体中文 · <a href="README.en.md">English</a> · <a href="#快速开始">快速开始</a> · <a href="docs/plugin.md">插件安装</a> · <a href="#统计口径">统计口径</a> · <a href="#数据与隐私">数据与隐私</a>
+  简体中文 · <a href="README.en.md">English</a> · <a href="#一句话上手">一句话上手</a> · <a href="#快速开始">手动安装</a> · <a href="docs/plugin.md">插件指南</a> · <a href="#统计口径">统计口径</a> · <a href="#数据与隐私">数据与隐私</a>
 </p>
 
 整个插件的灵感来自 [**Agy Powertools**](https://github.com/WhiteBr1ck/agy-powertools)。感谢 [WhiteBr1ck](https://github.com/WhiteBr1ck) 和所有贡献者把用量、费用与模型分布做进同一个概览页。**Codex PowerTools** 是为 Codex 独立实现的社区版本，与原项目及 OpenAI 均无隶属关系。
@@ -22,6 +22,14 @@
 </picture>
 
 <p align="center"><sub>所有截图都来自模拟会话。金额按模型单价估算，实际扣款以官方账单为准。</sub></p>
+
+## 一句话上手
+
+把下面这句话发给 Codex 或其他能在本机执行命令的 AI Agent。
+
+```text
+请把 https://github.com/R4iny917/Codex-PowerTools 装到我的 Codex 里，验证安装结果并告诉我怎么打开。
+```
 
 ## 快速开始
 

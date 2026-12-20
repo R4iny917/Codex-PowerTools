@@ -1,0 +1,26 @@
+{
+  "name": "codex-powertools",
+  "version": "0.1.2",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.2.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "tsc --noEmit",
+    "start": "node --disable-warning=ExperimentalWarning server/local.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "0.475.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  }
+}

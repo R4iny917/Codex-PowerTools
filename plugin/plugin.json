@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-powertools",
+  "version": "0.1.2",
+  "description": "在本机查看 Codex 用量、缓存命中率、美元估算和项目分布。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Codex PowerTools",
+        "shortDescription": "查看 Codex 用量、项目分布与美元估算",
+        "longDescription": "按日期、模型和项目查看本机 Codex 用量。按配置的单价估算等效费用，实际扣费请查看官方账单。",
+        "category": "Productivity",
+        "brandColor": "#181818",
+        "composerIcon": "./assets/icon.svg",
+        "composerIconDark": "./assets/icon-dark.svg",
+        "logo": "./assets/icon.svg",
+        "logoDark": "./assets/icon-dark.svg"
+      }
+    }
+  }
+}
